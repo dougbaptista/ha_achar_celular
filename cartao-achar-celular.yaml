@@ -1,0 +1,34 @@
+# Cartão "Achar celular": escolhe o celular na lista e toca ou para o alarme.
+# Em um dashboard: Editar > Adicionar cartão > Manual, e cole tudo abaixo.
+# Precisa da integração Achar Celular instalada (cria select.achar_celular_celular,
+# button.achar_celular_tocar e button.achar_celular_parar).
+type: vertical-stack
+cards:
+  - type: tile
+    entity: select.achar_celular_celular
+    name: Celular a procurar
+    icon: mdi:cellphone-search
+    features:
+      - type: select-options
+  - type: grid
+    columns: 2
+    square: false
+    cards:
+      - type: tile
+        entity: button.achar_celular_tocar
+        name: Tocar
+        icon: mdi:cellphone-sound
+        tap_action:
+          action: perform-action
+          perform_action: button.press
+          target:
+            entity_id: button.achar_celular_tocar
+      - type: tile
+        entity: button.achar_celular_parar
+        name: Parar
+        icon: mdi:cellphone-off
+        tap_action:
+          action: perform-action
+          perform_action: button.press
+          target:
+            entity_id: button.achar_celular_parar

@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Achar Celular","data":{"name":"Nome (ex.: Celular do João)","notify_service":"Serviço de notificação do app","platform":"Sistema do celular","ble_uuid":"UUID do BLE Transmitter (opcional)"}}},"error":{"uuid_invalido":"O UUID precisa ter 32 caracteres hexadecimais"},"abort":{"already_configured":"Esse celular já foi adicionado"}}}
