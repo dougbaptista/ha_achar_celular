@@ -80,6 +80,8 @@ Escolha o celular na lista, aperte **Tocar**, e ele toca por cerca de 40 segundo
 - **Android:** manda uma notificação de voz (`TTS`) no canal de alarme em volume máximo, que toca mesmo no silencioso.
 - **iPhone:** manda uma notificação crítica com som, que também ignora o silencioso.
 
-## Licença
+## Créditos e licença
 
-MIT.
+Criado por [Douglas Baptista](https://dougsmarthome.com.br) (Doug Smart Home).
+Licença [Apache 2.0](LICENSE). Se fizer fork ou redistribuir, mantenha o arquivo
+[NOTICE](NOTICE) e indique que o projeto se baseia neste, com link para o original.
